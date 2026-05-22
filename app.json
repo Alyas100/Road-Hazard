@@ -1,118 +1,26 @@
 {
   "expo": {
-    "name": "rating-app",
-    "slug": "rating-app",
+    "name": "RoadHazardApp",
     "owner": "alyas",
+    "slug": "RoadHazardApp",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
-    "scheme": "ratingapp",
-    "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
-    "ios": {
-      "supportsTablet": true
-    },
-    "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
-      },
-      "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
-    },
-    "web": {
-      "output": "static",
-      "favicon": "./assets/images/favicon.png"
-    },
-    "plugins": [
-      "expo-router",
-      [
-        "expo-splash-screen",
-        {
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 200,
-          "resizeMode": "contain",
-          "backgroundColor": "#ffffff",
-          "dark": {
-            "backgroundColor": "#000000"
-          }
-        }
-      ]
-    ],
-    "experiments": {
-      "typedRoutes": true,
-      "reactCompiler": true
-    },
     "extra": {
-      "BACKEND_API_URL": {
-        "expo": {
-          "name": "rating-app",
-          "slug": "rating-app",
-          "version": "1.0.0",
-          "orientation": "portrait",
-          "icon": "./assets/images/icon.png",
-          "scheme": "ratingapp",
-          "userInterfaceStyle": "automatic",
-          "newArchEnabled": true,
-          "ios": {
-            "supportsTablet": true
-          },
-          "android": {
-            "adaptiveIcon": {
-              "backgroundColor": "#E6F4FE",
-              "foregroundImage": "./assets/images/android-icon-foreground.png",
-              "backgroundImage": "./assets/images/android-icon-background.png",
-              "monochromeImage": "./assets/images/android-icon-monochrome.png"
-            },
-            "edgeToEdgeEnabled": true,
-            "predictiveBackGestureEnabled": false
-          },
-          "web": {
-            "output": "static",
-            "favicon": "./assets/images/favicon.png"
-          },
-          "plugins": [
-            "expo-router",
-            [
-              "expo-splash-screen",
-              {
-                "image": "./assets/images/splash-icon.png",
-                "imageWidth": 200,
-                "resizeMode": "contain",
-                "backgroundColor": "#ffffff",
-                "dark": {
-                  "backgroundColor": "#000000"
-                }
-              }
-            ],
-            "expo-router",
-            [
-              "expo-splash-screen",
-              {
-                "image": "./assets/images/splash-icon.png",
-                "imageWidth": 200,
-                "resizeMode": "contain",
-                "backgroundColor": "#ffffff",
-                "dark": {
-                  "backgroundColor": "#000000"
-                }
-              }
-            ]
-          ],
-          "experiments": {
-            "typedRoutes": true,
-            "reactCompiler": true
-          },
-          "extra": {
-            "BACKEND_API_URL": "http://192.168.1.9:3001/api"
-          }
-        }
+      "firebaseConfig": {
+        "apiKey": "AIzaSyDNKxNuSf1ZAiBFNNv6f-bO4vnKQleywZY",
+        "authDomain": "online-hackathon-e7b63.firebaseapp.com",
+        "databaseURL": "https://online-hackathon-e7b63-default-rtdb.asia-southeast1.firebasedatabase.app",
+        "projectId": "online-hackathon-e7b63",
+        "storageBucket": "online-hackathon-e7b63.firebasestorage.app",
+        "messagingSenderId": "921342285069",
+        "appId": "1:921342285069:web:9ac8959cf4eaeaa3178c44",
+        "measurementId": "G-FNCBQ1EC57"
       },
-      "router": {},
-      "eas": {
-        "projectId": "168099b0-1586-4ff4-80d2-2fb0823877f3"
+      "googleAuth": {
+        "expoClientId": "YOUR_EXPO_CLIENT_ID",
+        "iosClientId": "YOUR_IOS_CLIENT_ID",
+        "androidClientId": "YOUR_ANDROID_CLIENT_ID",
+        "webClientId": "555750767356-9n6651jest9k7tg56daq2jn3inibgmhl.apps.googleusercontent.com"
       }
     }
   }
